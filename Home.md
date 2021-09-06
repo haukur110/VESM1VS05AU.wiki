@@ -6,4 +6,4 @@ Hérna er nafnspjaldið með logo:
 
 Hérna er kassinn:
 
-![](https://github.com/haukur110/VESM1VS05AU/blob/f1257b2b7296ff90ba82d7fffc3dcb1fcce805f2/Kassi.svg)
+![](https://github.com/haukur110/VESM1VS05AU/blob/2d45a8aad0b054e7a44821a47916de15a67f1abf/Kassi.svg)
