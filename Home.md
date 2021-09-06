@@ -2,7 +2,7 @@
 
 Hérna er nafnspjaldið með logo:
 
-![](https://github.com/haukur110/VESM1VS05AU/blob/e6e01155cd0d0f30e24d9051c289def9bd738e59/nafnspjald.svg)
+![](https://github.com/haukur110/VESM1VS05AU/blob/ef73de2f3a3ccb018454f289ad92c6eeee231854/nafnspjald.svg)
 
 Hérna er kassinn:
 
