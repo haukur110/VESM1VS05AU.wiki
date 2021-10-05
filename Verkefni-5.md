@@ -4,6 +4,10 @@ DC mótor snýst endalsaust á meðan hann er tengdur við rafmang og er ekki mj
 ## 2. Hvernig er hægt að stjórna í hvora áttina DC mótor snýst án kóða?
 Hægt er að snúa við vírunum til að fá öfugan snúning.
 
+# 5.2 Servo mótors
+1. Settu upp og keyrðu sweep kóðann á brauðbretti: [Sweep video linkur](https://www.youtube.com/watch?v=clgs7cH-0bI)
+2. Settu upp og keyrðu Knob kóðann á brauðbretti: [Knob video linkur](https://www.youtube.com/watch?v=VPHQwiLtFgU)
+
 # 5.3 Rafþéttar (e. capasitors)
 ## 1. Hver er munurinn á rafhlöðu og rafþétti?
 Rafhlaða inniheldur meira rafmagn heldur en rafétti, en rafþétti getur gefið meira rafmagn frá sér.
