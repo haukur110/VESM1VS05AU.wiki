@@ -1,4 +1,4 @@
-[Video link: klárað verkefni](https://youtu.be/RcxtcqU3eFg)
+[Video link: klárað verkefni](https://youtu.be/p1-RRPTpjQg)
 
 Simon says Kassinn:
 
