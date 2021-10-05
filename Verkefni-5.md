@@ -49,5 +49,5 @@ force = 9,8m/s2 * 0,1kg = 0,98N gerir þá að snúningsvægi = 0.98 * 0.5 = 0,4
 ## Hver er snúningshraði út ef snúningshraði mótors er 1000 RPM
 1000 / 25 = 40.
 # 5.11
-## Útskýrðu hvað þetta línurit sýnir ok
-sambandið á milli amp og staums á mótor.
+## Útskýrðu hvað þetta línurit sýnir okkur
+Synir sambandið á milli amp og staums á mótor.
